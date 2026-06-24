@@ -1,0 +1,130 @@
+{
+  "slug": "dang-ky-tap-gym",
+  "campaignName": "LP_DANG_KY_TAP_GYM",
+  "seoTitle": "Đăng Ký Tập Gym No Limits – Ưu Đãi Tháng 7",
+  "seoDescription": "Tham gia No Limits Gym – phòng gym cao cấp tại trung tâm. Đăng ký hôm nay nhận ưu đãi đặc biệt. Huấn luyện viên chuyên nghiệp, thiết bị hiện đại.",
+  "hero": {
+    "headline": "KHÔNG CÓ GIỚI HẠN. CHỈ CÓ KẾT QUẢ.",
+    "subheadline": "Phòng gym cao cấp dành cho những người nghiêm túc với mục tiêu của mình. Huấn luyện viên 1-1, thiết bị đỉnh cao, cộng đồng đẳng cấp.",
+    "ctaText": "Đăng ký ngay – Miễn phí buổi đầu",
+    "ctaHref": "#lead-form"
+  },
+  "benefits": {
+    "headline": "Tại sao chọn No Limits?",
+    "items": [
+      {
+        "icon": "Dumbbell",
+        "title": "Thiết bị cao cấp",
+        "description": "Hệ thống máy tập nhập khẩu từ Mỹ và Châu Âu, bảo trì định kỳ hàng tuần."
+      },
+      {
+        "icon": "Users",
+        "title": "PT chuyên nghiệp",
+        "description": "Huấn luyện viên có chứng chỉ quốc tế NASM/ACE, kinh nghiệm 5+ năm."
+      },
+      {
+        "icon": "Clock",
+        "title": "Mở cửa 24/7",
+        "description": "Tập bất kể giờ nào phù hợp với lịch làm việc của bạn."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Cam kết kết quả",
+        "description": "Hoàn tiền 100% nếu không thấy kết quả sau 30 ngày tập đúng lộ trình."
+      }
+    ]
+  },
+  "socialProof": {
+    "headline": "Hơn 500 hội viên đã thay đổi",
+    "testimonials": [
+      {
+        "name": "Nguyễn Minh Tuấn",
+        "result": "Giảm 12kg trong 3 tháng",
+        "quote": "PT ở đây rất tận tâm, lịch tập được thiết kế riêng cho mình. Kết quả vượt cả kỳ vọng!",
+        "avatar": "/images/testimonials/tuan.jpg"
+      },
+      {
+        "name": "Trần Thị Hoa",
+        "result": "Tăng 8kg cơ nạc",
+        "quote": "Môi trường tập rất chuyên nghiệp. Thiết bị xịn, không gian thoáng. Rất đáng tiền.",
+        "avatar": "/images/testimonials/hoa.jpg"
+      },
+      {
+        "name": "Lê Hoàng Nam",
+        "result": "Chinh phục thi đấu thể hình",
+        "quote": "Từ người tập tay ngang đến lên sân thi đấu chỉ sau 8 tháng. Không thể tin được!",
+        "avatar": "/images/testimonials/nam.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "headline": "Chọn gói phù hợp với bạn",
+    "plans": [
+      {
+        "name": "ESSENTIAL",
+        "price": "990.000",
+        "unit": "/ tháng",
+        "features": [
+          "Không giới hạn lượt vào",
+          "Tủ đồ cá nhân",
+          "Khăn tập miễn phí",
+          "1 buổi PT miễn phí/tháng"
+        ],
+        "highlight": false,
+        "ctaText": "Đăng ký Essential"
+      },
+      {
+        "name": "ELITE",
+        "price": "1.990.000",
+        "unit": "/ tháng",
+        "features": [
+          "Tất cả quyền lợi Essential",
+          "4 buổi PT 1-1/tháng",
+          "Lịch tập cá nhân hoá",
+          "Tư vấn dinh dưỡng",
+          "Ưu tiên đặt lớp học nhóm"
+        ],
+        "highlight": true,
+        "ctaText": "Đăng ký Elite – Phổ biến nhất"
+      },
+      {
+        "name": "BLACK",
+        "price": "3.500.000",
+        "unit": "/ tháng",
+        "features": [
+          "Tất cả quyền lợi Elite",
+          "PT không giới hạn",
+          "Phòng tập VIP riêng",
+          "Massage phục hồi 2 buổi/tháng",
+          "Hỗ trợ 24/7 qua Zalo"
+        ],
+        "highlight": false,
+        "ctaText": "Đăng ký Black"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Tôi chưa tập bao giờ, có phù hợp không?",
+      "answer": "Hoàn toàn phù hợp! Chúng tôi có PT tư vấn miễn phí buổi đầu, đánh giá thể lực và thiết kế lộ trình tập từ cơ bản nhất cho người mới bắt đầu."
+    },
+    {
+      "question": "Có thể đăng ký tập thử trước không?",
+      "answer": "Có! Điền form bên dưới, chúng tôi sẽ liên hệ trong 30 phút để đặt lịch buổi tập thử miễn phí cho bạn."
+    },
+    {
+      "question": "Phòng gym mở cửa những giờ nào?",
+      "answer": "No Limits mở cửa 24/7 kể cả ngày lễ. Buổi tối từ 22h–6h sáng có thể vào bằng thẻ thành viên."
+    },
+    {
+      "question": "Hủy thẻ có được hoàn tiền không?",
+      "answer": "Trong 30 ngày đầu, nếu bạn không hài lòng với bất kỳ lý do gì, chúng tôi hoàn 100% phí thành viên."
+    }
+  ],
+  "cta": {
+    "headline": "Bắt đầu hành trình của bạn ngay hôm nay",
+    "subheadline": "Đừng chờ đợi thêm. Mỗi ngày trì hoãn là một ngày bạn xa mục tiêu hơn.",
+    "ctaText": "Đăng ký tư vấn miễn phí",
+    "ctaHref": "#lead-form"
+  }
+}

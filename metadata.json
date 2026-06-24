@@ -1,0 +1,6 @@
+{
+  "name": "No Limits CMS",
+  "description": "Premium Gym Enterprise Management System for tracking physical fitness, active memberships, class scheduling, check-ins, personal trainers, and revenue analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
